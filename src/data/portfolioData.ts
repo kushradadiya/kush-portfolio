@@ -159,7 +159,7 @@ export const PROJECTS: ProjectItem[] = [
       { label: '3D Models', value: 'Spine & ROM' },
       { label: 'Status', value: 'Live' },
     ],
-    githubUrl: 'https://github.com/kushradadiya/physiocare-hospital-3d',
+    githubUrl: 'https://github.com/kushradadiya/physiocare-hospital',
     liveUrl: 'https://physiocare-hospital.kushradadiya.workers.dev',
     accentColor: '#10b981',
     secondaryColor: '#22d3ee',
