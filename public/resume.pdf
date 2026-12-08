@@ -1,0 +1,123 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2650 >>
+stream
+BT
+/F2 20 Tf
+50 745 Td
+(KUSH RADADIYA) Tj
+/F1 11 Tf
+0 -18 Td
+(MCA Student | Aspiring Software Developer) Tj
+0 -15 Td
+(Ahmedabad, Gujarat, India | 9313025336 | kushradadiya234@gmail.com) Tj
+0 -14 Td
+(GitHub: https://github.com/kushradadiya | LinkedIn: linkedin.com/in/kush-radadiya-02b827269/) Tj
+
+/F2 13 Tf
+0 -26 Td
+(PROFESSIONAL SUMMARY) Tj
+/F1 10 Tf
+0 -15 Td
+(Motivated and detail-oriented Software Developer and Computer Applications graduate seeking a) Tj
+0 -13 Td
+(full-time role in the IT Services industry. Skilled in React.js, JavaScript, Python, Core Java,) Tj
+0 -13 Td
+(C/C++, HTML, CSS, Tailwind CSS, Vite, Firebase, and Cloudflare Workers.) Tj
+
+/F2 13 Tf
+0 -24 Td
+(EDUCATION) Tj
+/F2 11 Tf
+0 -15 Td
+(Master of Computer Applications (MCA) - Final Year | Silver Oak University, Ahmedabad) Tj
+/F2 11 Tf
+0 -15 Td
+(Bachelor of Computer Applications (BCA) - CGPA: 8.56 | Silver Oak University, Ahmedabad) Tj
+
+/F2 13 Tf
+0 -24 Td
+(PROJECTS & LIVE GAMES) Tj
+/F2 11 Tf
+0 -15 Td
+(JetOps Arena - Live Browser Action Game (jetopsarena.kushradadiya.workers.dev)) Tj
+/F1 10 Tf
+0 -13 Td
+(- Interactive aerial combat web game deployed on Cloudflare Workers for global low-latency play.) Tj
+
+/F2 11 Tf
+0 -18 Td
+(Ludo Royale - Live Board Game (ludo-royale.kushradadiya.workers.dev)) Tj
+/F1 10 Tf
+0 -13 Td
+(- Digital Ludo board game with turn-based mechanics and responsive mobile/desktop UI.) Tj
+
+/F2 11 Tf
+0 -18 Td
+(Disease Prediction System using AI/ML (medpredict-ai.kushradadiya.workers.dev)) Tj
+/F1 10 Tf
+0 -13 Td
+(- Built a 3D AI/ML clinical triage & disease prediction system across 30 conditions with CF Workers.) Tj
+0 -12 Td
+(- Features Random Forest scoring, 3D DNA/Neural models, vitals triage & diagnostic export.) Tj
+
+/F2 11 Tf
+0 -18 Td
+(Physiotherapy Hospital Management System (physiocare-hospital.kushradadiya.workers.dev)) Tj
+/F1 10 Tf
+0 -13 Td
+(- Built a 3D physiotherapy clinic platform with React.js, Three.js, Vite, Firebase & CF Workers.) Tj
+0 -12 Td
+(- Includes interactive 3D Spine/Joint models, recovery tracker, appointments & billing exports.) Tj
+
+/F2 13 Tf
+0 -24 Td
+(TECHNICAL SKILLS) Tj
+/F1 10 Tf
+0 -15 Td
+(Programming Languages: C, C++, Core Java, Python, SQL) Tj
+0 -13 Td
+(Web Technologies: HTML, CSS, JavaScript, React.js, Tailwind CSS) Tj
+0 -13 Td
+(Tools & Platforms: Vite, Firebase, Cloudflare Workers) Tj
+0 -13 Td
+(Core Concepts: Machine Learning (Random Forest), OOP, Problem Solving, Frontend Development) Tj
+
+/F2 13 Tf
+0 -22 Td
+(LANGUAGES) Tj
+/F1 10 Tf
+0 -14 Td
+(English, Hindi, Gujarati) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000002943 00000 n 
+0000003011 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+3084
+%%EOF
