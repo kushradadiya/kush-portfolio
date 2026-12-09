@@ -1,10 +1,8 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Send, Github, Linkedin, FileText, Mail, CheckCircle, Globe } from 'lucide-react';
+import { Send, Github, Linkedin, FileText, Mail, Phone, MapPin, CheckCircle, Compass } from 'lucide-react';
 import { DEVELOPER_PROFILE } from '../data/portfolioData';
-import { ContactGlobeScene } from './three/ContactGlobeScene';
 import { TiltSpotlightCard } from './ui/TiltSpotlightCard';
-import { MagneticButton } from './ui/MagneticButton';
 
 interface ContactSectionProps {
   onOpenResume: () => void;
@@ -18,16 +16,14 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
     e.preventDefault();
     if (!formData.name || !formData.email || !formData.message) return;
     setSubmitted(true);
-    setTimeout(() => {
-      setFormData({ name: '', email: '', message: '' });
-    }, 300);
+    setFormData({ name: '', email: '', message: '' });
   };
 
   return (
     <section id="contact" className="relative py-20 sm:py-28 border-t border-white/[0.06]">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-          {/* Left 3D Globe & Direct Links */}
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          {/* Left Epilogue & Direct Channels */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -37,23 +33,37 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
           >
             <div className="space-y-3">
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-panel border border-cyan-400/30 text-xs font-mono text-cyan-300">
-                <Globe className="w-3.5 h-3.5" />
-                <span>GLOBAL COLLABORATION</span>
+                <Compass className="w-3.5 h-3.5" />
+                <span>CHAPTER 05 • NEXT CHAPTER</span>
               </div>
               <h2 className="text-3xl sm:text-4xl font-bold font-display tracking-tight">
-                Let&apos;s Build Something <span className="text-gradient">Extraordinary</span>
+                Let&apos;s Write the <span className="text-gradient">Next Chapter</span> Together
               </h2>
               <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
-                Open to Staff/Senior engineering roles, 3D web architecture consulting, and ambitious product builds.
+                I&apos;m actively seeking a full-time Software Developer role in the IT Services industry where I can contribute with React.js, JavaScript, Python, Core Java, and cloud web engineering.
               </p>
             </div>
 
-            <div className="rounded-3xl glass-panel border border-white/10 overflow-hidden">
-              <ContactGlobeScene />
+            <div className="space-y-2.5 text-sm text-slate-300">
+              <div className="flex items-center gap-2.5">
+                <MapPin className="w-4 h-4 text-emerald-400" />
+                <span>{DEVELOPER_PROFILE.location}</span>
+              </div>
+              <div className="flex items-center gap-2.5">
+                <Phone className="w-4 h-4 text-cyan-400" />
+                <a href={`tel:${DEVELOPER_PROFILE.socials.phone}`} className="hover:text-cyan-300 transition-colors">
+                  {DEVELOPER_PROFILE.socials.phone}
+                </a>
+              </div>
+              <div className="flex items-center gap-2.5">
+                <Mail className="w-4 h-4 text-violet-400" />
+                <a href={`mailto:${DEVELOPER_PROFILE.socials.email}`} className="hover:text-cyan-300 transition-colors">
+                  {DEVELOPER_PROFILE.socials.email}
+                </a>
+              </div>
             </div>
 
-            {/* Social & Resume Quick Links */}
-            <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-2 gap-3">
+            <div className="grid grid-cols-2 gap-3 pt-1">
               <a
                 href={DEVELOPER_PROFILE.socials.github}
                 target="_blank"
@@ -75,22 +85,15 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
               <button
                 type="button"
                 onClick={onOpenResume}
-                className="flex items-center gap-2.5 p-3 rounded-xl glass-panel glass-panel-hover border border-white/10 text-sm text-slate-200 text-left"
+                className="col-span-2 flex items-center justify-center gap-2.5 p-3 rounded-xl glass-panel glass-panel-hover border border-white/10 text-sm text-cyan-300"
               >
-                <FileText className="w-4 h-4 text-cyan-400" />
-                <span>Resume PDF</span>
+                <FileText className="w-4 h-4" />
+                <span>View &amp; Download Resume PDF</span>
               </button>
-              <a
-                href={`mailto:${DEVELOPER_PROFILE.socials.email}`}
-                className="flex items-center gap-2.5 p-3 rounded-xl glass-panel glass-panel-hover border border-white/10 text-sm text-slate-200"
-              >
-                <Mail className="w-4 h-4 text-violet-400" />
-                <span>Email Me</span>
-              </a>
             </div>
           </motion.div>
 
-          {/* Right Interactive Form */}
+          {/* Right Contact Form */}
           <motion.div
             initial={{ opacity: 0, y: 24 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -104,9 +107,9 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
                   <div className="w-14 h-14 mx-auto rounded-2xl bg-emerald-400/15 border border-emerald-400/40 flex items-center justify-center text-emerald-400">
                     <CheckCircle className="w-8 h-8" />
                   </div>
-                  <h3 className="text-2xl font-bold font-display text-white">Message Dispatched</h3>
+                  <h3 className="text-2xl font-bold font-display text-white">Message Sent</h3>
                   <p className="text-sm text-slate-400 max-w-md mx-auto">
-                    Thanks for reaching out! I typically respond within 24 hours. You can also connect directly on LinkedIn or GitHub.
+                    Thank you for reaching out! I&apos;ll get back to you shortly. You can also connect directly on LinkedIn or email me.
                   </p>
                   <button
                     type="button"
@@ -129,7 +132,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
                         required
                         value={formData.name}
                         onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                        placeholder="Jane Doe"
+                        placeholder="Recruiter / Hiring Manager"
                         className="w-full px-4 py-3 rounded-xl bg-slate-950/60 border border-white/10 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-cyan-400 transition-colors"
                       />
                     </div>
@@ -143,7 +146,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
                         required
                         value={formData.email}
                         onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                        placeholder="jane@company.com"
+                        placeholder="you@company.com"
                         className="w-full px-4 py-3 rounded-xl bg-slate-950/60 border border-white/10 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-cyan-400 transition-colors"
                       />
                     </div>
@@ -151,7 +154,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
 
                   <div className="space-y-1.5">
                     <label htmlFor="contact-message" className="text-xs font-mono text-slate-300">
-                      PROJECT OR ROLE DETAILS
+                      MESSAGE
                     </label>
                     <textarea
                       id="contact-message"
@@ -159,7 +162,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenResume }) 
                       required
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      placeholder="Tell me about your team, timeline, or 3D web vision..."
+                      placeholder="Let's discuss a Software Developer opportunity or project..."
                       className="w-full px-4 py-3 rounded-xl bg-slate-950/60 border border-white/10 text-sm text-white placeholder:text-slate-500 focus:outline-none focus:border-cyan-400 transition-colors resize-none"
                     />
                   </div>

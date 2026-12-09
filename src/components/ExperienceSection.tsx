@@ -17,10 +17,10 @@ export const ExperienceSection: React.FC = () => {
         >
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-panel border border-emerald-400/30 text-xs font-mono text-emerald-300">
             <Briefcase className="w-3.5 h-3.5" />
-            <span>EDUCATION &amp; JOURNEY</span>
+            <span>CHAPTER 04 • THE JOURNEY</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold font-display tracking-tight">
-            Academic <span className="text-gradient">Foundation</span>
+            From <span className="text-gradient">Foundations</span> to Production
           </h2>
           <p className="text-slate-400 text-sm sm:text-base max-w-xl mx-auto">
             MCA Final Year student &amp; BCA graduate (8.56 CGPA) from Silver Oak University, Ahmedabad.

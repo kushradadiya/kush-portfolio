@@ -12,11 +12,11 @@ interface NavbarProps {
 }
 
 const NAV_LINKS = [
-  { label: 'About', href: '#hero' },
-  { label: 'Projects', href: '#projects' },
-  { label: 'Skills 3D', href: '#skills' },
-  { label: 'Education', href: '#experience' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Story', href: '#hero' },
+  { label: 'Case Studies', href: '#projects' },
+  { label: 'Toolkit', href: '#skills' },
+  { label: 'Journey', href: '#experience' },
+  { label: 'Connect', href: '#contact' },
 ];
 
 export const Navbar: React.FC<NavbarProps> = ({ accentTheme, onChangeTheme, onOpenResume }) => {
